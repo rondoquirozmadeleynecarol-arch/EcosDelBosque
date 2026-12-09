@@ -1,8 +1,144 @@
-:root{--ink:#0c1b19;--panel:#142622;--ivory:#f4ecd9;--gold:#d5bb84;--muted:#bbc5bb;--edge:#405045;--serif:Georgia,'Times New Roman',serif;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--ink);color:var(--ivory);font:1rem/1.55 'Trebuchet MS',Arial,sans-serif}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #ffdf82;outline-offset:4px}header{background:#0b1918;border-bottom:1px solid #76674580}.navwrap,.terwrap,.area{width:min(1200px,89%);margin:auto}.navwrap{min-height:73px;display:flex;align-items:center;gap:4vw;justify-content:space-between}.marca{font:600 1.32rem var(--serif);display:flex;align-items:center;gap:.7rem;white-space:nowrap}.marca img{width:34px;height:41px}.navwrap nav{display:flex;align-items:center;gap:2.25rem}.navwrap nav a,.bajojuego,.ambient button,footer{font-size:.9rem}.navwrap nav a:hover,.bajojuego a:hover,footer a:hover{color:var(--gold)}.navplay{display:flex;align-items:center;gap:.6rem;border:1px solid #b49b66;padding:.42rem 1.4rem;color:#ecd09b}.navplay span,.secundario span{font-size:1.3rem}.skip{position:absolute;left:5%;top:-100px;z-index:9;background:var(--ink);padding:12px}.skip:focus{top:5px}
-.hero{isolation:isolate;position:relative;min-height:550px;height:clamp(540px,73vh,790px);overflow:hidden;display:grid;align-items:center;background:#101f19 url(media/bosque.webp) center 52%/cover}.fondo,.velo{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.fondo{object-fit:cover;object-position:center 52%}.velo{background:linear-gradient(90deg,#071613bb 0%,#091810a6 27%,#08130c22 59%,transparent 75%),linear-gradient(0deg,#091914af,transparent 21%)}.heroin{width:min(1200px,89%);margin:0 auto;padding:25px 0 34px}.kicker,.terintro span,.docs small{font-size:.76rem;letter-spacing:.18em;font-weight:bold;text-transform:uppercase;color:var(--gold)}.kicker{display:flex;align-items:center;gap:14px}.kicker i{display:block;width:34px;height:1px;background:var(--gold);position:relative}.kicker i:after{content:'';width:6px;height:6px;position:absolute;right:0;top:-2px;background:var(--gold);transform:rotate(45deg)}h1,h2,h3,p{margin:0}h1{font:normal clamp(5.5rem,8.8vw,9rem)/.87 var(--serif);letter-spacing:-.062em;margin:26px 0 23px;color:#fff3d8}h1 em,h2 em{font-weight:normal;color:var(--gold)}.hero p{font-size:clamp(1rem,1.25vw,1.18rem);line-height:1.65;color:#eeeede;text-shadow:0 1px 5px #091912}.acciones{display:flex;gap:12px;margin-top:29px}.primario,.secundario{font:600 1rem var(--serif);letter-spacing:.025em;min-height:46px;padding:0 1.38rem;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid #c8b080}.primario{background:#dfc48c;color:#17241a;box-shadow:inset 0 0 0 3px #dfc48c,inset 0 0 0 4px #705f394f}.primario b{font:normal .8rem Arial}.secundario{background:#09171386;color:var(--ivory);border-color:#a29876}.primario:hover{background:#eedcb1}.secundario:hover,.navplay:hover{background:#273c30}.ambient{display:flex;position:absolute;right:4%;bottom:18px;gap:6px}.ambient button{background:#0b1b18dc;color:#eadfc6;border:1px solid #d3c49360;padding:.35rem .65rem;border-radius:2px;font-size:.78rem}.ambient button span:first-child{color:var(--gold)}
-.territorios{background:#142720;border-block:1px solid #83764790}.terwrap,.puertas{display:flex;align-items:center}.terwrap{min-height:100px}.terintro{width:22%;padding-right:1rem}.terintro span{font-size:.65rem;color:#b5b59b}.terintro strong{font:normal 1.43rem var(--serif);display:block}.puertas{flex:1}.puertas a{flex:1;display:flex;align-items:center;justify-content:center;gap:14px;min-height:55px;border-left:1px solid #516044;font:1.27rem var(--serif);transition:background .2s}.puertas a:hover{background:#233c30}.puertas svg{width:35px;height:35px;fill:none;stroke:var(--elemento);stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6}
-.historia,.cine{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:8%;padding-block:80px}.area h2{font:normal clamp(2.8rem,5vw,5.4rem)/1 var(--serif);letter-spacing:-.052em;margin:16px 0 18px}.area p{color:var(--muted);max-width:62ch;line-height:1.8}.cuento p+p{margin-top:1em}.sesion,.archivo{padding-block:70px}.jugartitulo{margin-bottom:24px}.marco{aspect-ratio:16 / 9;background:#0b1918 url(media/bosque.webp) center/cover;border:1px solid #796d4a}.iniciar{height:100%;display:grid;place-items:center;background:#06120f65}.marco iframe{display:block;width:100%;height:100%;border:0}.bajojuego{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;color:var(--gold);padding-top:16px}.windows-download{background:transparent;color:var(--gold);border:1px solid #877b57;padding:.44rem .9rem;border-radius:2px}.windows-status{font-size:.83rem}.banda{border-block:1px solid var(--edge);background:#152622}.cine{grid-template-columns:.75fr 1.25fr}.cine video{width:100%;aspect-ratio:16/9;background:#071511;border:1px solid var(--edge)}.docs{display:grid;grid-template-columns:1fr 1fr;margin-top:32px;gap:32px}.docs>a,.pend{border-block:1px solid var(--edge);padding:24px 10px 26px 0;display:flex;align-items:center;justify-content:space-between}.docs h3{font:normal 1.8rem var(--serif);margin:8px 0}.docs small{font-size:.68rem}.docs b{color:var(--gold);font-size:1.6rem}.docs a:hover h3{color:var(--gold)}footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:1.8rem 5.5%;color:#c1c1ad;border-top:1px solid var(--edge);background:#091512}
-@media(max-width:800px){.navwrap{flex-wrap:wrap;justify-content:space-between;gap:4px;padding:10px 0}.navwrap nav{order:3;width:100%;justify-content:space-between;gap:6px;border-top:1px solid #354438;margin-top:5px;padding-top:7px}.hero{min-height:510px;height:65vh}.heroin{padding-top:70px}.hero,.fondo{background-position:62% center;object-position:62% center}.velo{background:linear-gradient(90deg,#081812d9,#08181282 52%,#08181225)}.terwrap{display:block;padding:14px 0}.terintro{display:none}.puertas a:first-child{border:none}.puertas a{gap:5px;font-size:1rem}.puertas svg{width:28px}.historia,.cine{gap:24px;padding-block:46px}.historia,.cine,.docs{grid-template-columns:1fr}.docs{gap:12px}.sesion,.archivo{padding-block:44px}footer{flex-wrap:wrap}}
-@media(max-width:500px){.navwrap nav a{font-size:.8rem}.marca{font-size:1.18rem}.navplay{padding:.25rem .9rem}.desktop{display:none}.hero{height:610px;min-height:0;align-items:end}.hero,.fondo{background-position:70% top;object-position:70% top}.velo{background:linear-gradient(0deg,#081713 1%,#081713e8 33%,#08171340 70%,#08171310)}.heroin{padding:0 0 64px}.hero h1{font-size:5.5rem}.heroin p{max-width:33ch}.ambient{bottom:12px}.puertas a{flex-direction:column;gap:1px}.acciones{gap:8px}.acciones a{padding:0 1rem}.bajojuego{flex-direction:column}footer span:nth-child(2){width:100%;order:3}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* Ecos del Bosque: el bosque al atardecer y la tipografía del menú del juego (IM Fell English SC + Spectral). */
+@font-face{font-family:'Fell SC';src:url(media/fuentes/IMFellEnglishSC-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Spectral;src:url(media/fuentes/Spectral-Medium.ttf) format('truetype');font-weight:400 500;font-display:swap}
+@font-face{font-family:Spectral;src:url(media/fuentes/Spectral-SemiBold.ttf) format('truetype');font-weight:600 700;font-display:swap}
+@font-face{font-family:Spectral;src:url(media/fuentes/Spectral-Italic.ttf) format('truetype');font-style:italic;font-display:swap}
+
+:root{
+  --noche:#140e0b; --tierra:#1d1511; --tarjeta:#231a15; --borde:#4a3a2e;
+  --marfil:#f3e9d2; --texto:#e4d8c0; --tenue:#bfae94;
+  --oro:#d29a3c; --oro-claro:#ecc077; --brasa:#e0823a; --dusk:#3b2638;
+  --titulo:'Fell SC','IM Fell English SC',Georgia,serif; --cuerpo:Spectral,Georgia,'Times New Roman',serif;
+  color-scheme:dark
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--noche);color:var(--texto);font:500 1.075rem/1.65 var(--cuerpo);-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:var(--oro-claro)}
+a:hover{color:var(--marfil)}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;color:var(--marfil);margin:0;letter-spacing:.01em}
+p{margin:0 0 1em}
+strong{color:var(--marfil);font-weight:600}
+kbd{font:600 .85em var(--cuerpo);color:var(--marfil);background:#2e231c;border:1px solid #5d4a39;border-bottom-width:2px;border-radius:4px;padding:.05em .4em;white-space:nowrap}
+:focus-visible{outline:3px solid var(--oro-claro);outline-offset:3px}
+.ancho{width:min(1180px,90%);margin-inline:auto}
+.saltar{position:absolute;left:1rem;top:-60px;z-index:20;background:var(--marfil);color:var(--noche);padding:.5rem 1rem}
+.saltar:focus{top:.5rem}
+
+/* cabecera */
+.cabecera{position:sticky;top:0;z-index:10;background:#140e0bdd;backdrop-filter:blur(8px);border-bottom:1px solid #4a3a2e99}
+.cabecera-in{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:1rem}
+.marca{display:flex;align-items:center;gap:.6rem;font:1.35rem var(--titulo);color:var(--marfil);text-decoration:none;margin:0}
+.cabecera nav{display:flex;gap:clamp(.9rem,3vw,2.4rem)}
+.cabecera nav a{font:1.15rem var(--titulo);color:var(--texto);text-decoration:none;padding:.35rem 0;border-bottom:1px solid transparent}
+.cabecera nav a:hover{color:var(--oro-claro);border-color:var(--oro)}
+
+/* portada: el campamento al atardecer */
+.portada{position:relative;isolation:isolate;overflow:hidden;min-height:min(88vh,820px);display:flex;align-items:center;
+  background:radial-gradient(120% 90% at 8% 100%,#5a2f24 0%,#3b2638 38%,#1c1219 70%,var(--noche) 100%)}
+.portada-imagen{position:absolute;z-index:-1;inset:0 0 0 auto;width:min(62%,1060px);background:url(media/bosque-atardecer.jpg) center/cover;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.portada:after{content:'';position:absolute;inset:auto 0 0;height:120px;z-index:-1;background:linear-gradient(transparent,var(--noche))}
+.portada-in{padding-block:4.5rem 5rem}
+.antetitulo{font:600 .82rem var(--cuerpo);letter-spacing:.22em;text-transform:uppercase;color:var(--oro);margin:0 0 .9rem}
+h1{font-size:clamp(4rem,9vw,7.6rem);line-height:.92;text-shadow:0 2px 18px #0009}
+h1 span{font-size:.78em;display:inline-block;margin-left:.08em}
+.filete{width:min(220px,40%);height:1px;margin:1.6rem 0 1.5rem;background:linear-gradient(90deg,var(--oro),transparent);position:relative}
+.filete:after{content:'';position:absolute;left:46%;top:-3px;width:7px;height:7px;background:var(--oro);transform:rotate(45deg)}
+.entradilla{max-width:34rem;font-size:clamp(1.08rem,1.5vw,1.25rem);color:var(--marfil);text-shadow:0 1px 8px #000c}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin:2rem 0 1.1rem}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:0 1.5rem;border-radius:3px;
+  font:1.2rem var(--titulo);letter-spacing:.02em;text-decoration:none;cursor:pointer;border:1px solid var(--oro);transition:background .2s,color .2s,transform .2s}
+.boton span{font:.8em Arial,sans-serif}
+.boton-principal{background:linear-gradient(180deg,#e9b25a,#c98a2f);color:#1d1209;border-color:#f0c47c;box-shadow:0 6px 24px #e0823a40}
+.boton-principal:hover{background:linear-gradient(180deg,#f3c776,#d89a3e);color:#1d1209;transform:translateY(-1px)}
+.boton-secundario{background:#140e0bb0;color:var(--marfil)}
+.boton-secundario:hover{background:#3b2638;color:var(--marfil)}
+.aviso-portada{font-size:.95rem;color:var(--tenue);text-shadow:0 1px 6px #000}
+
+/* secciones */
+.seccion{padding-block:clamp(3.5rem,8vw,6rem)}
+.seccion-oscura{background:linear-gradient(180deg,#1b1217,#21151b 50%,#1b1217);border-block:1px solid var(--borde)}
+.seccion-cab{max-width:46rem;margin-bottom:2rem}
+.seccion-cab h2{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.05;margin-bottom:.8rem}
+.nota{font-size:.92rem;color:var(--tenue)}
+
+/* juego integrado */
+.juego{position:relative;aspect-ratio:16/9;background:#0c0806 url(media/capturas/campamento.jpg) center/cover;border:1px solid var(--borde);border-radius:4px;overflow:hidden;box-shadow:0 20px 60px #0008}
+.juego-portada{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:1rem;padding:1rem;text-align:center;background:radial-gradient(circle,#140e0b55,#140e0bcc)}
+.juego iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--noche)}
+.solo-tactil{display:none;max-width:30rem;font-size:.95rem;color:var(--marfil);background:#140e0bcc;padding:.6rem .9rem;border-radius:3px;margin:0}
+@media (hover:none) and (pointer:coarse){.solo-tactil{display:block}}
+.juego-barra{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:.8rem 0 2.6rem}
+.enlace{background:none;border:0;padding:.3rem 0;font:inherit;font-size:1rem;color:var(--oro-claro);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.enlace:disabled{color:var(--tenue);cursor:default;text-decoration:none;opacity:.7}
+
+.reglas{display:grid;grid-template-columns:1.05fr 1.15fr .9fr;gap:1.2rem}
+.tarjeta{background:linear-gradient(180deg,#261c17,#1d1511);border:1px solid var(--borde);border-radius:4px;padding:1.5rem 1.6rem}
+.tarjeta h3{font-size:1.75rem;margin-bottom:.7rem;color:var(--oro-claro)}
+.tarjeta ul{padding-left:1.1rem;margin:0}
+.tarjeta li+li{margin-top:.5rem}
+.teclas{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;margin:0 0 1rem}
+.teclas dt{color:var(--marfil);font-weight:600}
+.teclas dd{margin:0;color:var(--texto)}
+
+.galeria{list-style:none;padding:0;margin:2.6rem 0 .4rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.galeria li:first-child{grid-column:span 2;grid-row:span 2}
+.galeria figure{margin:0;position:relative;height:100%;border-radius:4px;overflow:hidden;border:1px solid var(--borde)}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{position:absolute;inset:auto 0 0;padding:1.4rem .8rem .5rem;font-size:.95rem;color:var(--marfil);background:linear-gradient(transparent,#140e0be6)}
+.pie-galeria{font-size:.85rem;color:var(--tenue)}
+
+/* tráiler */
+.trailer{display:grid;grid-template-columns:.8fr 1.6fr;gap:2.5rem;align-items:center}
+.trailer video{width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid var(--borde);border-radius:4px;box-shadow:0 20px 60px #0009}
+
+/* descargas */
+.descargas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.descarga{display:flex;flex-direction:column}
+.descarga p:not(.formato){flex:1}
+.formato{font:600 .78rem var(--cuerpo);letter-spacing:.16em;text-transform:uppercase;color:var(--oro);margin-bottom:.6rem}
+.descarga .boton{align-self:flex-start;font-size:1.1rem}
+
+.pie{border-top:1px solid var(--borde);padding-block:2.2rem;background:#0f0a08}
+.pie-in{display:grid;gap:.3rem}
+.pie p{margin:0}
+
+@media (max-width:960px){
+  .reglas,.descargas{grid-template-columns:1fr 1fr}
+  .reglas .tarjeta:last-child{grid-column:span 2}
+  .trailer{grid-template-columns:1fr;gap:1.2rem}
+  .galeria{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:1.02rem}
+  .cabecera-in{min-height:54px}
+  .marca{font-size:1.15rem}
+  .cabecera nav a{font-size:1.02rem}
+  .portada{min-height:0;align-items:flex-end;background:var(--noche)}
+  .portada-imagen{inset:0;width:100%;height:58vw;max-height:330px;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent);background-position:60% 40%}
+  .portada-in{padding:calc(min(58vw,330px) - 4.2rem) 0 2.4rem}
+  h1{font-size:3.6rem}
+  .entradilla{font-size:1.05rem}
+  .acciones{margin-top:1.4rem}
+  .acciones .boton{flex:1 1 100%}
+  .reglas,.descargas{grid-template-columns:1fr}
+  .reglas .tarjeta:last-child{grid-column:auto}
+  .tarjeta{padding:1.2rem}
+  .teclas{grid-template-columns:1fr;gap:0}
+  .teclas dd{margin-bottom:.55rem}
+  .galeria li:first-child{grid-column:span 2;grid-row:auto}
+  .descarga .boton{align-self:stretch}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.galeria li:first-child img{object-position:50% 65%}
+@media (max-width:640px){
+  .marca{white-space:nowrap;font-size:1.05rem;gap:.45rem}
+  .marca img{width:20px;height:24px}
+  .cabecera nav{gap:.85rem}
+  .cabecera nav a{font-size:.98rem}
+  .portada-in{padding:calc(min(58vw,330px) - 1.2rem) 0 2rem}
+  .portada:after{display:none}
+}
+@media (max-width:360px){.cabecera nav a{font-size:.9rem}.marca{font-size:.95rem}}
