@@ -1,10 +1,161 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c1d1c"><title>Ecos del Bosque · Aventura elemental</title><meta name="description" content="Vuelve al Bosque Encantado con la Linterna de los Ecos. Explora sus cuatro territorios, descubre a sus habitantes en 3D y juega la aventura en Unity."><link rel="icon" href="media/emblema.svg"><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="atlas.css"><script src="pagina.js" defer></script><script src="windows/descarga.js" defer></script><script type="module" src="atlas.js"></script></head>
-<body><a class="skip" href="#principal">Saltar al contenido</a><header><div class="navwrap"><a href="#principal" class="marca"><img src="media/emblema.svg" alt=""> Ecos del Bosque</a><nav aria-label="Principal"><a href="#historia">Historia</a><a href="#atlas">Atlas elemental</a><a href="#trailer">Tráiler</a><a href="#archivo">Documentos</a></nav><a class="navplay" href="#jugar"><span aria-hidden="true">▷</span> Jugar</a></div></header>
-<main id="principal"><section class="hero" aria-labelledby="titulo"><video class="fondo" muted loop playsinline preload="none" poster="media/bosque.webp" aria-hidden="true"></video><div class="velo"></div><div class="heroin"><div class="kicker"><i></i> Aventura de fantasía en 3D</div><h1 id="titulo">Ecos del<br><em>Bosque</em></h1><p>Los ríos fluyen al revés. Tu maestro ha desaparecido.<br class="desktop"> Toma la linterna y sigue los ecos hasta su origen.</p><div class="acciones"><a class="primario" href="#jugar"><b aria-hidden="true">▶</b> Jugar ahora</a><a class="secundario" href="#trailer"><span aria-hidden="true">▷</span> Ver tráiler</a></div></div><div class="ambient"><button id="sonido" aria-pressed="false" aria-label="Activar sonido ambiental"><span aria-hidden="true">♫</span> <span class="sonidoval">Sonido desactivado</span></button><button id="mov" aria-label="Pausar fondo animado">Ⅱ</button></div></section>
-<section class="territorios" aria-label="Viajar a un territorio"><div class="terwrap"><div class="terintro"><span>EXPLORAR</span><strong>Los territorios</strong></div><div class="puertas" id="puertas"></div></div></section>
-<section class="historia area" id="historia"><div><div class="kicker"><i></i> El origen</div><h2>El regreso<br>del <em>aprendiz.</em></h2></div><div class="cuento"><p>Cuando dejaste la casa del maestro, el bosque aún estaba en equilibrio. Ahora una señal mágica te llama de vuelta. Los senderos han cambiado y la corrupción se extiende desde los santuarios.</p><p>Un rey sin magia codicia los cuatro corazones elementales. Con la Linterna de los Ecos podrás leer los símbolos ocultos, seguir el rastro de la traición y encontrar la forma de liberar a tu maestro.</p></div></section>
-<section id="atlas" aria-label="Atlas del bosque"></section>
-<section id="jugar" class="area sesion"><div class="jugartitulo"><div class="kicker"><i></i> Unity · Un jugador</div><h2>Entra al <em>bosque.</em></h2><p>Juega en computadora con teclado y ratón. Abre las instrucciones del menú de Unity para consultar los controles.</p></div><div class="marco" id="marco"><div class="iniciar"><button class="primario" id="iniciar"><b aria-hidden="true">▶</b> Iniciar videojuego</button></div></div><div class="bajojuego"><a href="juego/index.html" target="_blank" rel="noopener">Abrir juego en otra pestaña ↗</a><div id="windows"></div></div></section>
-<section id="trailer" class="banda"><div class="area cine"><div><div class="kicker"><i></i> Avance de presentación · 0:42</div><h2>El <em>tráiler.</em></h2><p>Un primer vistazo al aprendiz, las criaturas y los cuatro corazones que sostienen el bosque.</p></div><video controls playsinline preload="none" poster="media/avance.webp" aria-label="Avance de presentación de Ecos del Bosque" src="media/trailer.mp4"></video></div></section>
-<section id="archivo" class="area archivo"><div class="kicker"><i></i> Desarrollo del videojuego</div><h2>Archivo del <em>bosque.</em></h2><div class="docs"><a href="documentos/GDD-Ecos-del-Bosque.pdf" download><div><small>PDF · 13 PÁGINAS</small><h3>Game Design Document (GDD)</h3><p>El diseño del juego, sus mecánicas y sus escenarios.</p></div><b aria-hidden="true">↓</b></a><a href="documentos/High-Concept-Ecos-del-Bosque.pdf" download><div><small>PDF · 6 PÁGINAS</small><h3>High Concept inicial</h3><p>La propuesta original de la aventura.</p></div><b aria-hidden="true">↓</b></a><a href="documentos/High-Concept-Actualizado.pdf" download><div><small>PDF · 7 PÁGINAS</small><h3>High Concept actualizado</h3><p>La versión revisada del concepto del videojuego.</p></div><b aria-hidden="true">↓</b></a></div></section></main>
-<footer><span class="marca"><img src="media/emblema.svg" alt=""> Ecos del Bosque</span><span>Proyecto de Game Development</span><a href="#principal">Volver al inicio ↑</a></footer><audio id="audio" src="media/ambiente.mp3" loop preload="none"></audio></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#140e0b">
+<title>Ecos del Bosque · Aventura 3D en el navegador</title>
+<meta name="description" content="Ecos del Bosque: aventura 3D en tercera persona. Cruza el bosque al atardecer, esquiva a los caballeros grises, reúne las cuatro gemas de la cueva y vuelve a la fogata. Juega en el navegador o descarga la versión para Windows.">
+<meta property="og:title" content="Ecos del Bosque">
+<meta property="og:description" content="Reúne las cuatro gemas de la cueva y vuelve a la fogata. Aventura 3D hecha en Unity.">
+<meta property="og:image" content="media/bosque-atardecer.jpg">
+<link rel="icon" href="media/emblema.svg">
+<link rel="preload" href="media/fuentes/IMFellEnglishSC-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="pagina.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="ancho cabecera-in">
+    <a href="#principal" class="marca"><img src="media/emblema.svg" alt="" width="26" height="31"> Ecos del Bosque</a>
+    <nav aria-label="Secciones">
+      <a href="#jugar">Jugar</a>
+      <a href="#trailer">Tráiler</a>
+      <a href="#descargas">Descargas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="portada" aria-labelledby="titulo">
+    <div class="portada-imagen" role="img" aria-label="El campamento del juego al atardecer: la fogata encendida, una tienda y troncos entre los árboles"></div>
+    <div class="ancho portada-in">
+      <p class="antetitulo">Aventura 3D · Un jugador</p>
+      <h1 id="titulo">Ecos<br><span>del Bosque</span></h1>
+      <div class="filete" aria-hidden="true"></div>
+      <p class="entradilla">Cae la tarde sobre el campamento. En la cueva del norte, cuatro gemas brillan entre montones de monedas, y los caballeros grises vigilan el camino. Recógelas y vuelve a la fogata antes de perder tus tres corazones.</p>
+      <div class="acciones">
+        <a class="boton boton-principal" id="jugar-ya" href="#jugar"><span aria-hidden="true">▶</span> Jugar en el navegador</a>
+        <a class="boton boton-secundario" href="#trailer">Ver el tráiler</a>
+      </div>
+      <p class="aviso-portada">Gratis y sin instalar nada. Necesitas teclado y ratón; también puedes <a href="#descargas">descargarlo para Windows</a>.</p>
+    </div>
+  </section>
+
+  <section id="jugar" class="seccion" aria-labelledby="t-jugar">
+    <div class="ancho">
+      <header class="seccion-cab">
+        <p class="antetitulo">Jugar</p>
+        <h2 id="t-jugar">Entra al bosque</h2>
+        <p>La compilación final del juego, aquí mismo. Pulsa <strong>Iniciar el juego</strong>, espera a que cargue (unos 40 MB la primera vez) y haz clic dentro del juego para que reciba el teclado y el sonido.</p>
+      </header>
+
+      <div class="juego" id="juego">
+        <div class="juego-portada" id="juego-portada">
+          <button class="boton boton-principal" id="iniciar" type="button"><span aria-hidden="true">▶</span> Iniciar el juego</button>
+          <p class="solo-tactil">En móviles y tabletas el juego no se puede controlar: necesita teclado y ratón. Puedes ver el tráiler o descargar la versión para Windows.</p>
+        </div>
+      </div>
+      <div class="juego-barra">
+        <button type="button" class="enlace" id="pantalla-completa" disabled>⛶ Pantalla completa</button>
+        <a class="enlace" href="juego/index.html" target="_blank" rel="noopener">Abrir el juego en otra pestaña ↗</a>
+      </div>
+
+      <div class="reglas">
+        <article class="tarjeta">
+          <h3>Objetivo</h3>
+          <p>Reúne las <strong>4 gemas</strong> del tesoro de la cueva (dos rojas y dos azules) pulsando <kbd>F</kbd> junto a cada una. Después vuelve a la <strong>fogata del campamento</strong>: al entrar en su círculo con las cuatro gemas, ganas.</p>
+          <ul>
+            <li>Empiezas con <strong>3 corazones</strong> y cada golpe de un caballero quita uno. Sin corazones aparece <em>Perdiste</em>, con Reintentar o Volver al menú.</li>
+            <li>Tres espadazos derriban a un caballero. Patrullan su zona, te persiguen si te acercas y vuelven si te alejas.</li>
+            <li>Arriba ves tus corazones, el objetivo actual, las gemas (0 / 4) y el tiempo.</li>
+          </ul>
+        </article>
+        <article class="tarjeta">
+          <h3>Controles</h3>
+          <dl class="teclas">
+            <dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> o flechas</dt><dd>Caminar</dd>
+            <dt>Mantener <kbd>Mayús</kbd></dt><dd>Correr</dd>
+            <dt><kbd>Espacio</kbd></dt><dd>Saltar</dd>
+            <dt>Clic izquierdo</dt><dd>Lanzar la espada</dd>
+            <dt><kbd>F</kbd></dt><dd>Recoger gemas, monedas y el farol, subir a la balsa, leer, abrir puertas</dd>
+            <dt><kbd>F</kbd> o <kbd>Esc</kbd></dt><dd>Cerrar un libro</dd>
+            <dt>Clic derecho + ratón</dt><dd>Girar la cámara</dd>
+            <dt>Ratón, o flechas y <kbd>Enter</kbd></dt><dd>Menús</dd>
+          </dl>
+          <p class="nota">También están en el panel «Controles» del menú. Con mando: stick izquierdo, gatillo derecho para correr, A para saltar, RB para la espada y X para interactuar.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>El camino</h3>
+          <p>El aventurero parte del campamento, junto a la hoguera, entre gnomos y un gato. El sendero lleva a la <strong>aldea del árbol</strong>, al <strong>pantano</strong>, que solo se cruza en la balsa del gnomo, y al <strong>claro</strong> donde patrullan los caballeros.</p>
+          <p>A la entrada de la <strong>cueva</strong>, un mago de túnica lavanda te ayuda con sus hechizos.</p>
+        </article>
+      </div>
+
+      <ul class="galeria" aria-label="Capturas del juego">
+        <li><figure><img src="media/capturas/aventurero.jpg" alt="Primer plano del aventurero de túnica y gorro verdes en el bosque al atardecer" loading="lazy" width="1200" height="675"><figcaption>El aventurero, al caer la tarde</figcaption></figure></li>
+        <li><figure><img src="media/capturas/balsa.jpg" alt="El aventurero cruza el pantano en la balsa del gnomo con el farol encendido" loading="lazy" width="960" height="540"><figcaption>El cruce en balsa</figcaption></figure></li>
+        <li><figure><img src="media/capturas/combate.jpg" alt="Dos caballeros grises se acercan al aventurero en el claro" loading="lazy" width="960" height="540"><figcaption>Los caballeros grises</figcaption></figure></li>
+        <li><figure><img src="media/capturas/tesoro.jpg" alt="Montones de monedas de oro y una gema roja en la cueva" loading="lazy" width="960" height="540"><figcaption>El tesoro de la cueva</figcaption></figure></li>
+        <li><figure><img src="media/capturas/victoria.jpg" alt="Pantalla de victoria: Recuperaste 4 gemas" loading="lazy" width="960" height="540"><figcaption>De vuelta en la fogata</figcaption></figure></li>
+      </ul>
+      <p class="pie-galeria">Capturas directas del juego.</p>
+    </div>
+  </section>
+
+  <section id="trailer" class="seccion seccion-oscura" aria-labelledby="t-trailer">
+    <div class="ancho trailer">
+      <header class="seccion-cab">
+        <p class="antetitulo">Tráiler · 0:59</p>
+        <h2 id="t-trailer">Un minuto en el bosque</h2>
+        <p>Jugabilidad real de la versión final: el aventurero en el campamento, el bosque al atardecer, la aldea del árbol, el cruce en balsa, la espada contra los caballeros, una gema recogida con <kbd>F</kbd> y la victoria.</p>
+        <p class="nota">Música: «Aventurero corriendo» y «Aventurero en combate», creación propia de Angela Maria Alvarez Acuña.</p>
+      </header>
+      <video id="video-trailer" controls playsinline preload="metadata" poster="media/trailer-poster.jpg" width="1920" height="1080">
+        <source src="trailer/Trailer_Ecos_del_Bosque.mp4" type="video/mp4">
+        Tu navegador no reproduce vídeo MP4. <a href="trailer/Trailer_Ecos_del_Bosque.mp4">Descarga el tráiler</a>.
+      </video>
+    </div>
+  </section>
+
+  <section id="descargas" class="seccion" aria-labelledby="t-descargas">
+    <div class="ancho">
+      <header class="seccion-cab">
+        <p class="antetitulo">Descargas</p>
+        <h2 id="t-descargas">Llévatelo contigo</h2>
+      </header>
+      <div class="descargas">
+        <article class="tarjeta descarga">
+          <p class="formato">ZIP · 73 MB · Windows 10/11 de 64 bits</p>
+          <h3>Versión para Windows</h3>
+          <p>Descomprime el ZIP y abre «Ecos del Bosque.exe», dentro de la carpeta «Ecos del Bosque».</p>
+          <a class="boton boton-principal" href="descargas/Ecos_del_Bosque_Windows.zip" download>↓ Descargar para Windows</a>
+        </article>
+        <article class="tarjeta descarga">
+          <p class="formato">PDF · Game Design Document</p>
+          <h3>GDD</h3>
+          <p>El juego entregado: reglas, controles, mecánicas, personajes, escenarios, interfaz, audio y créditos.</p>
+          <a class="boton boton-secundario" href="descargas/GDD_Ecos_del_Bosque.pdf" download>↓ Descargar GDD</a>
+        </article>
+        <article class="tarjeta descarga">
+          <p class="formato">PDF · Desarrollo y pruebas</p>
+          <h3>Informe técnico</h3>
+          <p>Cómo se construyó: escenas, scripts, compilaciones para navegador y Windows, pruebas y publicación.</p>
+          <a class="boton boton-secundario" href="descargas/Informe_Tecnico_Ecos_del_Bosque.pdf" download>↓ Descargar informe técnico</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="ancho pie-in">
+    <p class="marca"><img src="media/emblema.svg" alt="" width="22" height="26"> Ecos del Bosque</p>
+    <p>Un juego de Ivan Clever Morales Titirico, Angela Maria Alvarez Acuña y Madeleyne Carol Rondo Quiroz.</p>
+    <p class="nota">Game Development · Grupo 1 · 2026. Hecho con Unity. Tipografías IM Fell English SC y Spectral, con <a href="media/fuentes/OFL_Spectral.txt">licencia OFL</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

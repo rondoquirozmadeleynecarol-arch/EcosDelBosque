@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ecos del Bosque</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #140e0b; overflow: hidden; }
+      #unity-canvas { display: block; width: 100%; height: 100%; outline: none; background: #140e0b; }
+      #carga { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+               color: #F3E9D2; font: 600 22px Georgia, "Times New Roman", serif; letter-spacing: .04em; background: #140e0b; }
+      #carga small { font: italic 15px Georgia, serif; opacity: .75; }
+      #barra { width: min(420px, 70vw); height: 3px; background: rgba(243,233,210,.18); }
+      #barra i { display: block; height: 100%; width: 0; background: #D29A3C; transition: width .2s; }
+      #error { display: none; max-width: 80ch; padding: 0 24px; font: 15px/1.5 system-ui, sans-serif; color: #f6c7a0; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <div id="carga" role="status" aria-live="polite">
+      <span>Ecos del Bosque</span>
+      <div id="barra"><i></i></div>
+      <small id="estado">Cargando el bosque…</small>
+      <p id="error"></p>
+    </div>
+    <script src="Build/WebGL.loader.js"></script>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+      var barra = document.querySelector("#barra i");
+      canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); }); // clic derecho = girar la cámara
+      createUnityInstance(canvas, {
+        arguments: [],
+        dataUrl: "Build/WebGL.data.unityweb",
+        frameworkUrl: "Build/WebGL.framework.js.unityweb",
+        codeUrl: "Build/WebGL.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "Equipo Ecos del Bosque",
+        productName: "Ecos del Bosque",
+        productVersion: "1.0.0",
+      }, function (p) { barra.style.width = Math.round(p * 100) + "%"; })
+      .then(function (instancia) {
+        document.querySelector("#carga").remove();
+        canvas.focus();
+        window.unityInstance = instancia;
+      })
+      .catch(function (mensaje) {
+        document.querySelector("#estado").textContent = "No se pudo cargar el juego.";
+        var e = document.querySelector("#error"); e.style.display = "block"; e.textContent = String(mensaje);
+        console.error(mensaje);
+      });
+    </script>
+  </body>
+</html>
